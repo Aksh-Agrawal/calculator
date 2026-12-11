@@ -10,3 +10,4 @@ A simple web-based calculator built using HTML, CSS, and JavaScript.
 
 
 new one
+1
